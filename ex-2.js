@@ -2,5 +2,13 @@
 let numbers = [10, 20, 30, 40, 50];
 let total = 0;
 // Start coding here
+for(let i = 0; i< numbers.length; i++){
+    total += numbers[i]
+}
 
 console.log(total);
+
+// //2 
+// total = numbers.reduce((total,cur)=>total+cur, 0)
+// console.log(total);
+
